@@ -21,3 +21,5 @@ To create the most simple set these additional items will be needed.
 
 All this will allow you to craft a Battery Bank and a Solar Roof Tile. Once these items are craft you can place down the Solar Roof Tile and Battery Bank and provided there isn't too many appliances nearby you should have power during the day! 
 
+Solar panels and parts can be found in warehouses and other places that would fit that kind of equipment.
+
