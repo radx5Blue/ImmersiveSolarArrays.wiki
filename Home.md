@@ -19,7 +19,9 @@ To create the most simple set these additional items will be needed.
 * Electronics Scrap x 6
 * Metal Bar x 4
 
-All this will allow you to craft a Battery Bank and a Solar Roof Tile. Once these items are craft you can place down the Solar Roof Tile and Battery Bank and provided there isn't too many appliances nearby you should have power during the day! 
+All this will allow you to craft a Battery Bank and a Solar Roof Tile. Once these items are craft you can place down the Solar Roof Tile and Battery Bank and provided there isn't too many appliances nearby you should have power during the day!
+
+Battery banks work like containers and you place the batteries inside them. Note that if you want to use car batteries you need to wire them first. 
 
 Solar panels and parts can be found in warehouses and other places that would fit that kind of equipment.
 
