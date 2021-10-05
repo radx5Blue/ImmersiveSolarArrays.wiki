@@ -1,6 +1,6 @@
 # Welcome to the Immersive Solar Arrays for Project Zomboid wiki!
 
-Immersive Solar Arrays (ISA) adds a solar power system to Project Zomboid. Allow players to power their bases during the day, and during the night if they have enough battery capacity. ISA adds a number of new items to Zomboid, including solar panels, battery banks, deep-cycle batteries and recipes to convert car batteries into storage batteries.
+Immersive Solar Arrays (ISA) adds a solar power system to Project Zomboid. Allows players to power their bases during the day, and during the night if they have enough battery capacity. ISA adds a number of new items to Zomboid, including solar panels, battery banks, deep-cycle batteries and recipes to convert car batteries into storage batteries.
 
 
 
