@@ -23,5 +23,5 @@ All this will allow you to craft a Battery Bank and a Solar Roof Tile. Once thes
 
 Battery banks work like containers and you place the batteries inside them. Note that if you want to use car batteries you need to wire them first. 
 
-Solar panels and parts can be found in warehouses and other places that would fit that kind of equipment.
+Solar panels and parts can be found in warehouses, electronics stores and other places that would fit that kind of equipment. Inverters snd deep cycle batteries also be found in warehouses, garages and auto shops. All the loot is quite rare.
 
