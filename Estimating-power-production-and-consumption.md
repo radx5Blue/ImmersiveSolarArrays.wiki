@@ -3,11 +3,15 @@ Power consumption under solar power differs very slightly from vanilla for the s
 
 Power consumption of appliances is as follows:
 
-Stoves or fridge/freezer combos : 119.6 Ah
-Popsicle fridge: 147.2 Ah
-Television: 15.64 Ah
-Radio: 4.6 Ah
-Lamp: 1.84 Ah
+**Stoves or fridge/freezer combos : 119.6 Ah**
+
+**Popsicle fridge: 147.2 Ah**
+
+**Television: 15.64 Ah**
+
+**Radio: 4.6 Ah**
+
+**Lamp: 1.84 Ah**
 
 Solar panels can be expected to provide around 80 Ah under optimal conditions. Cloudiness and fog can reduce this output by 25%, and obviously they don't generate any power at night when it's completely dark.
 
