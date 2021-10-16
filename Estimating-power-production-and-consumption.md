@@ -20,6 +20,6 @@ A system should ideally have enough solar input that it can power all the runnin
 You'll find that batteries and the limited amount you can have is the limiting factor of your solar setup. The night is long and dark, and even moreso in winter. 
 If you have, for example, a popsicle fridge and a normal fridge, and two lamps, that already amounts to 270.48 Ah. That means that you need same Ah amount of batteries for each hour of darkness. Let's say you have a 12 hour night, that means you need a total battery capacity of 3245.76 Ah which equals to a battery rack almost fully decked with 200Ah batteries!
 
-Remember: the failsafe is your friend! Using a gas-powered generator to supplement your solar setup is a must if you're running a several power-intensive appliances.
+Remember: the failsafe is your friend! Using a gas-powered generator to supplement your solar setup is a must if you're running several power-intensive appliances.
 
 
