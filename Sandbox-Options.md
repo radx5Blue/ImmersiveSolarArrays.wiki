@@ -1,6 +1,6 @@
 There are various options for this mod you can select when starting a new sandbox game. Understanding what they do is the key to having the best experience with this mod.
 
-**Solar Panel Efficiency** - This is the percentage of power conversion efficiency of a max output of 83Ah. This is set to an unrealistic 90 by default, simply for reasons of playability. 25% is in the ballpark of modern solar panels, set it to 12 for an accurate 1993 experience. Note that if you set it very low, you will need to build a huge solar array to power even a modest base. It is advisable to raise the loot multiplierst if you use a very low setting.
+**Solar Panel Efficiency** - This is the percentage of power conversion efficiency of a max output of 83Ah. This is set to an unrealistic 90 by default, simply for reasons of playability. 25% is in the ballpark of modern solar panels, set it to 12 for an accurate 1993 experience. Note that if you set it very low, you will need to build a huge solar array to power even a modest base. It is advisable to raise the loot multipliers if you use a very low setting.
 
 **Battery Degrade Chance** - Battery degradation is set to a realistic rate by default. If you want to slow battery degradation even further, you can lower this number.
 
