@@ -4,7 +4,7 @@ There are various options for this mod you can select when starting a new sandbo
 
 **Battery Degrade Chance** - Battery degradation is set to a realistic rate by default. If you want to slow battery degradation even further, you can lower this number.
 
-**Solar Panel / Crate World Spawn**s - There are pre-placed solar panels and crates with solar equipment that spawn at certain predetermined location. This percentage represents the chance that any given panel or crate will be there when you arrive. Set to 100 if you want them to always be there, 0 if you don't want to see any pre-placed stuff.
+**Solar Panel / Crate World Spawn**s - There are pre-placed solar panels and crates with solar equipment that spawn at certain predetermined locations. This percentage represents the chance that any given panel or crate will be there when you arrive. Set to 100 if you want them to always be there, 0 if you don't want to see any pre-placed stuff.
 
 **Loot Rarity Multiplier, Panels, Misc, Batteries** - Solar panels and other loot that you'll find randomly are pretty rare by default. You can increase these multipliers if you want to increase the spawn rate. The separate multipliers cover panels, batteries, and the inverter and magazine respectively.
 
