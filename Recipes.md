@@ -2,7 +2,7 @@
 
 Requirement: Electrical lv. 5, screwdriver
 
-Materials: Either 2 100Ah Batteries, 3 75Ah batteries or 4 50Ah batteries
+Materials: Either 2 _100Ah Batteries_, 3 _75Ah batteries_ or 4_ 50Ah batteries_
 
 Product: DIY Battery
 
@@ -14,7 +14,7 @@ Product: DIY Battery
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: Car Battery type standard, sport or heavy-duty and electrical wire 
+Materials:_ Car Battery type standard_, _sport_ or _heavy-duty_ and_ electrical wire _
 
 Product: Wired battery
 
@@ -24,7 +24,7 @@ Product: Wired battery
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: Car Battery type standard, sport or heavy-duty 
+Materials: _Car Battery type standard_, _sport_ or _heavy-duty_ 
 
 Product: Car battery
 
@@ -34,7 +34,7 @@ Product: Car battery
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: Solar panel, 3 electric wires
+Materials: _Solar panel_, 3 _electric wires_
 
 Product: Solar roof tile
 
@@ -44,7 +44,7 @@ Product: Solar roof tile
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: Solar panel, 3 electric wires, 4 screws, 4 metal bars
+Materials: _Solar panel_, 3 _electric wires_, 4 _screws_, 4 _metal bars_
 
 Product: Wall-mounted solar panel
 
@@ -54,7 +54,7 @@ Product: Wall-mounted solar panel
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: Solar panel, 3 electric wires, 4 screws, 4 metal bars
+Materials: _Solar panel_, 3 _electric wires_, 4 _screw_s, 4 _metal bars_
 
 Product: Floor-mounted solar panel
 
@@ -64,7 +64,7 @@ Product: Floor-mounted solar panel
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: 3 electric wires, 5 small metal sheet, 6 electronics scrap, 4 metal bars, inverter
+Materials: 3 _electric wires_, 5 _small metal sheet_, 6 _electronics scrap_, 4 _metal bars_, _inverter_
 
 Product: Battery Bank
 
@@ -74,6 +74,6 @@ Product: Battery Bank
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: 2 electric wires, crafted remote V3, 50Ah Battery
+Materials: 2 _electric wires_, _crafted remote V3_, _50Ah Battery_
 
 Product: Solar Failsafe
