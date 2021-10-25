@@ -24,7 +24,7 @@ Product: Wired battery
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: _Car Battery type standard_ , _sport_ or _heavy-duty_ 
+Materials: Wired battery _50Ah_ , _75Ah_ or _100Ah_ 
 
 Product: Car battery
 
