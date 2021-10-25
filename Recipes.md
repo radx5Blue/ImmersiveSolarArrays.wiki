@@ -2,7 +2,7 @@
 
 Requirement: Electrical lv. 5, screwdriver
 
-Materials: Either **2** _100Ah Batteries_, _3_ _75Ah batteries_ or _4__ 50Ah batteries_
+Materials: Either **2** _100Ah Batteries_, _3_ _75Ah batteries_ or **4** _ 50Ah batteries_
 
 Product: DIY Battery
 
