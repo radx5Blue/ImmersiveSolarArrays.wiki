@@ -13,7 +13,7 @@ Power consumption of appliances is as follows:
 
 **Lamp: 1.84 Ah**
 
-Solar panels generate power according to a formula that can be simplified as number of panels x 83, the efficiency percentage is then applied to this value, and finally things like temperature, cloudiness and amount of light are applied to get the final value. Bad cloud conditions can reduce output by 25%, and temperature can have aither a positive effect (colder) or a negative effect (warmer) of a few %. Solar panels don't produce any power at night, obviously.
+Solar panels generate power according to a formula that can be simplified as number of panels x 83, the efficiency percentage is then applied to this value, and finally things like temperature, cloudiness and amount of light are applied to get the final value. Bad cloud conditions can reduce output by 25%, and temperature can have either a positive effect (colder) or a negative effect (warmer) of a few %. Solar panels don't produce any power at night, obviously.
 
 A system should ideally have enough solar input that it can power all the running appliances AND charge the batteries completely during daylight hours.
 
