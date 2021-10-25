@@ -14,7 +14,7 @@ Product: DIY Battery
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials:_ Car Battery type standard_, _sport_ or _heavy-duty_ and_ electrical wire _
+Materials: _Car Battery type standard_ , _sport_ or _heavy-duty_ and _electrical wire_
 
 Product: Wired battery
 
@@ -24,7 +24,7 @@ Product: Wired battery
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: _Car Battery type standard_, _sport_ or _heavy-duty_ 
+Materials: _Car Battery type standard_ , _sport_ or _heavy-duty_ 
 
 Product: Car battery
 
@@ -34,7 +34,7 @@ Product: Car battery
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: _Solar panel_, **3** _electric wires_
+Materials: _Solar panel_ , **3** _electric wires_
 
 Product: Solar roof tile
 
@@ -44,7 +44,7 @@ Product: Solar roof tile
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: _Solar panel_, **3** _electric wires_, **4** _screws_, **4** _metal bars_
+Materials: _Solar panel_ , **3** _electric wires_ , **4** _screws_ , **4** _metal bars_
 
 Product: Wall-mounted solar panel
 
@@ -54,7 +54,7 @@ Product: Wall-mounted solar panel
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: _Solar panel_, **3** _electric wires_, **4** _screw_s, **4** _metal bars_
+Materials: _Solar panel_ , **3** _electric wires_ , **4** _screws_ , **4** _metal bars_
 
 Product: Floor-mounted solar panel
 
@@ -64,7 +64,7 @@ Product: Floor-mounted solar panel
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: **3** _electric wires_, **5** _small metal sheet_, **6** _electronics scrap_, **4** _metal bars_, _inverter_
+Materials: **3** _electric wires_ , **5** _small metal sheet_ , **6** _electronics scrap_ , **4** _metal bars_ , _inverter_
 
 Product: Battery Bank
 
@@ -74,6 +74,6 @@ Product: Battery Bank
 
 Requirement: Electrical lv. 3, screwdriver
 
-Materials: **2** _electric wires_, _crafted remote V3_, _50Ah Battery_
+Materials: **2** _electric wires_ , _crafted remote V3_ , _50Ah Battery_
 
 Product: Solar Failsafe
