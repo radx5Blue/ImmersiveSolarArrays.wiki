@@ -20,9 +20,8 @@ There are various options for this mod you can select when starting a new sandbo
 
 **DIY Battery Capacity** - The DIY battery is a special kind of battery you can craft from car batteries at electrical lv 5. This option sets its capacity in Ah.
 
+***
 
-
-
-
+**Performance** - To improve performance you can set the charge frequency to 1h, drain calculation to use the generator drain directly without scanning all items in area and set the chance for world spawns to 0.
 
  
