@@ -62,7 +62,7 @@ Product: Floor-mounted solar panel
 
 **Create Battery Bank**
 
-Requirement: Electrical lv. 3, screwdriver
+Requirement: Screwdriver, Electrical lv. 4, MetalWorking lv. 2
 
 Materials: **3** _electric wires_ , **5** _small metal sheet_ , **6** _electronics scrap_ , **4** _metal bars_ , _inverter_
 
