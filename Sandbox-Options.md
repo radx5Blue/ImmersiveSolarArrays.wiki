@@ -22,6 +22,10 @@ There are various options for this mod you can select when starting a new sandbo
 
 ***
 
+**Battery Bank Spawn** - Rarity of Battery Bank spawning in new found buildings when you're exploring. Chance is 1 in x, where x is based on the room type and the sandbox option.
+
+***
+
 **Performance** - To improve performance you can set the charge frequency to 1h, drain calculation to use the generator drain directly without scanning all items in area and set the chance for world spawns to 0.
 
  
