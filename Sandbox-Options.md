@@ -22,7 +22,7 @@ There are various options for this mod you can select when starting a new sandbo
 
 ***
 
-**Battery Bank Spawn** - Rarity of Battery Bank spawning in new found buildings when you're exploring. Chance is 1 in x, where x is based on the room type and the sandbox option.
+**Battery Bank Spawn** - Rarity of Battery Bank spawning in new found buildings when you're exploring. Chance is 1 in x, where x is based on the room type and the sandbox option. e.g Uncommon * GarageStorage: 1 in 12 - Rare * electronicsstorage: 1 in 9 - Very Rare * farmstorage: 1 in 80.
 
 ***
 
