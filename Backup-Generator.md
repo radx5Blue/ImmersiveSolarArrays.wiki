@@ -6,3 +6,13 @@ _*squares can be measured by using the walk to cursor_
 **Connecting Backup**: To connect a backup generator, place it near the Battery Bank and perform the generator's connect action. Backup generators are also connected automatically when you place the Battery Bank.
 
 The backup generator can be any type of regular generator, except Battery Bank.
+
+Debugging the setup:
+* open the UI window
+* enable the show backup info in debug tab
+* switch to details tab
+* look at the debug information
+
+Details of problem:
+valid area: player's skill is too low to connect the generator on that square.
+square not set up as backup: means the data hasn't been set to the Battery Bank and it won't check this square.
